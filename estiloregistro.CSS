@@ -1,0 +1,100 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fcc258;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.main-container {
+    display: flex;
+    width: 800px;
+    height: 500px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Sección Izquierda (Beige) */
+.register-section {
+    background-color: #f5e9d0; /* Color Beige */
+    flex: 1;
+    padding: 40px;
+    position: relative;
+}
+
+.register-section h2 { color: #666; font-weight: 300; margin-bottom: 30px; }
+
+.input-group { margin-bottom: 20px; }
+
+.input-group label {
+    display: block;
+    font-size: 12px;
+    color: #888;
+}
+
+.input-group input {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    background: transparent;
+    padding: 5px 0;
+    outline: none;
+}
+
+.btn-reg {
+    background-color: #FF5722; /* Naranja */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* Botón Central Circular */
+.center-toggle {
+    position: absolute;
+    right: -20px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #e0e0e0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 10;
+    color: #666;
+}
+
+/* Sección Derecha (Verde) */
+.login-section {
+    background: linear-gradient(135deg, #7ff016, #009688);
+    flex: 1;
+    padding: 40px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.login-section h2 { font-weight: 300; margin-bottom: 40px; }
+
+.social-buttons button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-fb { background-color: #3b5998; }
+.btn-tw { background-color: #1da1f2; }
+.btn-mail { background-color: #00dec6; }

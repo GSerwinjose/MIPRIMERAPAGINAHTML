@@ -1,0 +1,86 @@
+body
+
+* {
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body, html {
+    margin: 0;
+    height: 100%;
+}
+
+/* Fondo degradado */
+.background-container {
+    background: linear-gradient(135deg, #ecb44a 0%, #f8a529 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Tarjeta blanca central */
+.login-card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Icono circular */
+.user-icon img {
+    width: 80px;
+    background: #0a79f8;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+/* Campos de texto */
+.input-field {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1.5px solid #48c6ef;
+    border-radius: 8px;
+    outline: none;
+    color: #ec9b03;
+}
+
+.input-field::placeholder {
+    color: #efac48;
+}
+
+/* Texto de opciones */
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin: 10px 0 25px 0;
+    color: #666;
+}
+
+.options a {
+    text-decoration: none;
+    color: #666;
+}
+
+/* Botón Sign In */
+.signin-btn {
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    border: 2px solid #48c6ef;
+    color: #48c6ef;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signin-btn:hover {
+    background: #48c6ef;
+    color: white;
+}
+
